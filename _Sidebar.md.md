@@ -3,8 +3,10 @@
 
 # Mods
 - [[The Dark Ages]]
- - [[test-1]]
- - [[test-2]]
+- [[Installation]]  
+  - [[Installation/Linux]]  
+  - [[Installation/Windows]]  
+  - [[Installation/Mac]]  
 
 # Datapacks
 - [[Light's Changes]]
