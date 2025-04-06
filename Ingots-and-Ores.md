@@ -1,5 +1,5 @@
 # Necrosteel
-### ## Powdered Necrosteel
+### Powdered Necrosteel
 
 ## Necrosteel Ingot
 
