@@ -2,7 +2,7 @@
 - [[Home]]
 
 # Mods
-- [[The Dark Ages [WIP]]]
+- [[The Dark Ages]]
 
 # Datapacks
 - [[Light's Changes]]
