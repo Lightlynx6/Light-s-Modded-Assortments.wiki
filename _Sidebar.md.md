@@ -2,8 +2,8 @@
 - [[Home]]
 
 # Mods
-- The Dark Ages [WIP]
+- [[The Dark Ages [WIP]]]
 
 # Datapacks
-- Light's Changes
-- Speedy Pathways
+- [[Light's Changes]]
+- [[Speedy Pathways]]
