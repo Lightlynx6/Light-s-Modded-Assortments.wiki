@@ -1,12 +1,9 @@
 # Main Pages
 - [[Home]]
-- [[Getting Started]]
 
-# Guides
-- [[Installation]]
-- [[Configuration]]
-- [[Troubleshooting]]
+# Mods
+- The Dark Ages [WIP]
 
-# Development
-- [[API Reference]]
-- [[Contributing Guidelines]]
+# Datapacks
+- Light's Changes
+- Speedy Pathways
