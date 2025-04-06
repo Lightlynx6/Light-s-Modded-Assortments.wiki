@@ -20,7 +20,7 @@
 ## Regicite Ore
 ## Raw Regicite 
 ## Regicite Ingot
-Block of Regicite
+## Block of Regicite
 # Steel
 ## Steel Powder
 ## Steel Ingot 
