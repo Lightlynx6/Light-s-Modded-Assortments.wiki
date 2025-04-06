@@ -2,8 +2,7 @@
 - [[Home]]
 
 # Mods
-- [[The Dark Ages]]
-- [[Installation]]  
+- [[The Dark Ages]] 
   - [[Installation/Linux]]  
   - [[Installation/Windows]]  
   - [[Installation/Mac]]  
