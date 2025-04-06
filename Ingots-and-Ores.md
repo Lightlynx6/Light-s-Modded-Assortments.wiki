@@ -1,5 +1,9 @@
 # Necrosteel
+## Raw Necrosteel
 
+## Necrosteel Ingot
+
+## Block of Necrosteel
 # Nocturnite
 
 # Nyxium
