@@ -3,10 +3,11 @@
 
 # Mods
 - [[The Dark Ages]] 
-  - [[Installation/Linux]]  
-  - [[Installation/Windows]]  
-  - [[Installation/Mac]]  
-
+  - [[Materials]]  
+  - [[Blocks]]  
+  - [[Armor]]
+  - [[Weapons]]
+  - [[Effects]]
 # Datapacks
 - [[Light's Changes]]
 - [[Speedy Pathways]]
